@@ -1,0 +1,2 @@
+# Projeto desenvolvido com Python 3.12
+# Tkinter incluso na biblioteca padrão
